@@ -74,6 +74,13 @@ build finds its AppImage.
 - `docs/` — handbook, design notes, manufacturing, images
 - `CLAUDE_CODE_CHAT.md` — how this was designed, prompt by prompt
 
+## Design rules
+
+The documents and code here cite `CLAUDE_PCB.md` by section number. That file is now
+[ai-pcb-design](https://github.com/gallicchio/ai-pcb-design), a public guide to the lessons of
+these boards; its [LEGACY.md](https://github.com/gallicchio/ai-pcb-design/blob/main/LEGACY.md)
+says where each old section went.
+
 ## Licence
 
 Hardware under CERN-OHL-P v2 (`LICENSE-HARDWARE.txt`), scripts under MIT
